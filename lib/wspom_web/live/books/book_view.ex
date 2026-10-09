@@ -16,7 +16,7 @@ defmodule WspomWeb.Live.Books.BookView do
       apply_action(
         socket
         |> assign(:book, book)
-        |> assign(:stats, book |> Book.calculate_stats),
+        |> assign(:stats, book |> Wspom.BookStats.calculate_stats),
         socket.assigns.live_action,
         book,
         params)}

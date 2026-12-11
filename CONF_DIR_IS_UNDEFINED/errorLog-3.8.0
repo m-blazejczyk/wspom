@@ -1,0 +1,37 @@
+2026-11-12 23:04:22,353 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - Starting
+2026-11-12 23:04:22,363 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - OS Linux 7.2.15-76070215-generic amd64
+2026-11-12 23:04:22,363 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - Java version 25.0.4.1
+2026-11-12 23:04:22,363 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - Java home /usr/lib/jvm/java-25-openjdk-amd64
+2026-11-12 23:04:22,363 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - VASSAL version 3.8.0
+2026-11-12 23:04:22,758 [%PARSER_ERROR[pid]-AWT-EventQueue-0] INFO  VASSAL.launch.ModuleManager - Manager
+2026-11-12 23:04:26,968 [%PARSER_ERROR[pid]-SwingWorker-pool-1-thread-1] INFO  VASSAL.launch.AbstractLaunchAction - Loading module file /home/michal/Downloads/SCS-INS-4-4-0.vmod
+2026-11-12 23:04:27,138 [%PARSER_ERROR[pid]-SwingWorker-pool-1-thread-1] INFO  VASSAL.launch.TilingHandler - No images to tile.
+2026-11-12 23:04:27,139 [%PARSER_ERROR[pid]-SwingWorker-pool-1-thread-1] INFO  VASSAL.launch.AbstractLaunchAction - Loading module SCS_It Never Snows
+2026-11-12 23:04:27,140 [%PARSER_ERROR[pid]-SwingWorker-pool-1-thread-1] INFO  VASSAL.launch.AbstractLaunchAction - JVM maximum heap size: 1024 MB
+2026-11-12 23:04:27,143 [%PARSER_ERROR[pid]-SwingWorker-pool-1-thread-1] INFO  VASSAL.tools.io.ProcessLauncher - launching /usr/lib/jvm/java-25-openjdk-amd64/bin/java -Xms1024M -Xmx1024M -Duser.home=/home/michal -Duser.dir=/usr/share/vassal -cp /usr/share/vassal/lib/Vengine.jar VASSAL.launch.Player --load -- /home/michal/Downloads/SCS-INS-4-4-0.vmod
+2026-11-12 23:04:27,402 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - Starting
+2026-11-12 23:04:27,411 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - OS Linux 7.2.15-76070215-generic amd64
+2026-11-12 23:04:27,411 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - Java version 25.0.4.1
+2026-11-12 23:04:27,411 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - Java home /usr/lib/jvm/java-25-openjdk-amd64
+2026-11-12 23:04:27,411 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - VASSAL version 3.8.0
+2026-11-12 23:04:27,411 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.Launcher - Player
+2026-11-12 23:04:29,358 [%PARSER_ERROR[pid]-AWT-EventQueue-0] INFO  VASSAL.build.GameModule - SCS_It Never Snows version 4.40
+2026-11-12 23:04:39,441 [%PARSER_ERROR[pid]-AWT-EventQueue-0] INFO  VASSAL.build.module.GameState - This save was created with Vassal version '3.7' but you are running '3.8'
+2026-11-12 23:04:39,441 [%PARSER_ERROR[pid]-AWT-EventQueue-0] INFO  VASSAL.build.module.GameState - Loading save game /home/michal/Documents/Vassal/It-Never-Snows.vsav, created with module version 4.40
+2026-11-12 23:05:15,250 [%PARSER_ERROR[pid]-AWT-EventQueue-0] INFO  VASSAL.build.GameModule - Exiting
+2026-11-12 23:05:30,846 [%PARSER_ERROR[pid]-SwingWorker-pool-1-thread-2] INFO  VASSAL.launch.AbstractLaunchAction - Loading module file /home/michal/Downloads/SCS-INS-4-4-0.vmod
+2026-11-12 23:05:30,927 [%PARSER_ERROR[pid]-SwingWorker-pool-1-thread-2] INFO  VASSAL.launch.TilingHandler - No images to tile.
+2026-11-12 23:05:30,929 [%PARSER_ERROR[pid]-SwingWorker-pool-1-thread-2] INFO  VASSAL.launch.AbstractLaunchAction - Loading module SCS_It Never Snows
+2026-11-12 23:05:30,929 [%PARSER_ERROR[pid]-SwingWorker-pool-1-thread-2] INFO  VASSAL.launch.AbstractLaunchAction - JVM maximum heap size: 1024 MB
+2026-11-12 23:05:30,930 [%PARSER_ERROR[pid]-SwingWorker-pool-1-thread-2] INFO  VASSAL.tools.io.ProcessLauncher - launching /usr/lib/jvm/java-25-openjdk-amd64/bin/java -Xms1024M -Xmx1024M -Duser.home=/home/michal -Duser.dir=/usr/share/vassal -cp /usr/share/vassal/lib/Vengine.jar VASSAL.launch.Player --load -- /home/michal/Downloads/SCS-INS-4-4-0.vmod
+2026-11-12 23:05:31,201 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - Starting
+2026-11-12 23:05:31,211 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - OS Linux 7.2.15-76070215-generic amd64
+2026-11-12 23:05:31,211 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - Java version 25.0.4.1
+2026-11-12 23:05:31,211 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - Java home /usr/lib/jvm/java-25-openjdk-amd64
+2026-11-12 23:05:31,211 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.StartUp - VASSAL version 3.8.0
+2026-11-12 23:05:31,211 [%PARSER_ERROR[pid]-main] INFO  VASSAL.launch.Launcher - Player
+2026-11-12 23:05:33,167 [%PARSER_ERROR[pid]-AWT-EventQueue-0] INFO  VASSAL.build.GameModule - SCS_It Never Snows version 4.40
+2026-11-12 23:07:14,534 [%PARSER_ERROR[pid]-AWT-EventQueue-0] INFO  VASSAL.build.module.GameState - Loading save game /home/michal/Documents/Vassal/It-Never-Snows-Michal.vsav, created with module version 4.40
+2026-11-12 23:27:40,761 [%PARSER_ERROR[pid]-AWT-EventQueue-0] INFO  VASSAL.tools.io.ProcessLauncher - launching /usr/lib/jvm/java-25-openjdk-amd64/bin/java -classpath /usr/share/vassal/lib/Vengine.jar -Duser.dir=/usr/share/vassal VASSAL.launch.ModuleManager --update-game /home/michal/Documents/Vassal/It-Never-Snows-Michal.vsav
+2026-11-12 23:28:38,918 [%PARSER_ERROR[pid]-AWT-EventQueue-0] INFO  VASSAL.build.GameModule - Exiting
+2026-11-12 23:28:41,322 [%PARSER_ERROR[pid]-AWT-EventQueue-0] INFO  VASSAL.launch.ModuleManagerWindow - Exiting

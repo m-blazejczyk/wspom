@@ -22,7 +22,8 @@
   </ul>
   <ul class="pt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
     <%= for {year, count} <- @stats.years_list do %>
-      <WspomWeb.CardComponent.link_card name={year} info={"#{count} entries"} href={~p"/entries/view"} />
+      <WspomWeb.CardComponent.link_card name={year} info={"#{count} entries"}
+        href={~p"/entries/view"} />
     <% end %>
   </ul>
   <p class="px-2 text-xs leading-2 m-8">

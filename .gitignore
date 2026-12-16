@@ -44,3 +44,6 @@ npm-debug.log
 
 # mix LOCK file
 mix.lock
+
+/priv/static/images/*.png
+/rel/

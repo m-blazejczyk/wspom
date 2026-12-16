@@ -28,7 +28,7 @@ scp -r michal@rpi:'"/home/michal/wspom"/*.dat' .
 # Restore from backup (Local ==> Server)
 
 ```
-scp tags.dat weight.dat wspom.dat books.dat michal@rpi:/home/michal/wspom
+scp tags.dat weight.dat wspom.dat books.dat weather.dat michal@rpi:/home/michal/wspom
 ```
 
 or:
@@ -53,7 +53,7 @@ Go to the `wspom` folder:
 cd wspom
 ```
 
-First, enter the screen:
+First, enter `screen`:
 
 ```
 screen -r

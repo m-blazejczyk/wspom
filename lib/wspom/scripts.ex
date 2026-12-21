@@ -319,5 +319,17 @@ defmodule Wspom.Scripts do
       is_production: db.is_production,
     }
     new_db |> Wspom.DbBase.save_db_file("booksfixed.dat", "booksfixed_backup.dat")
- end
+  end
+
+  # Delete a book
+  def delete_book(id) do
+    db = Wspom.DbBase.load_db_file("books.dat")
+    new_books = db.books |> Enum.reject(fn b -> b.id == id end)
+    new_db = %{
+      books: new_books,
+      version: db.version,
+      is_production: db.is_production,
+    }
+    new_db |> Wspom.DbBase.save_db_file("booksfixed.dat", "booksfixed_backup.dat")
+  end
 end

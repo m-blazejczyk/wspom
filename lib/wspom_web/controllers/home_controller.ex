@@ -18,10 +18,13 @@ defmodule WspomWeb.HomeController do
 
   def entries(conn, _params) do
     stats = Wspom.Entries.Context.get_landing_page_stats()
+    %Date{month: month, day: day} = Utils.date_now()
     render(
       conn, :entries,
       layout: false,  # Skip the default app layout.
-      stats: stats
+      stats: stats,
+      month: month,
+      day: day
    )
   end
 end
